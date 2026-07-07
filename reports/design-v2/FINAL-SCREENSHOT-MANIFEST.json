@@ -1,0 +1,1070 @@
+{
+  "generatedAt": "2026-07-07T15:31:06.298Z",
+  "source": "AILA23 local development fallback workspace",
+  "note": "Screenshots were captured without production/customer DB data. Some DB-backed widgets may show fallback or setup states.",
+  "screenshotCount": 212,
+  "manifestCount": 212,
+  "missing": [],
+  "files": [
+    {
+      "file": "ceo-dashboard.png",
+      "status": "CAPTURED",
+      "bytes": 871334
+    },
+    {
+      "file": "ceo-mind-map.png",
+      "status": "CAPTURED",
+      "bytes": 228735
+    },
+    {
+      "file": "daily-news.png",
+      "status": "CAPTURED",
+      "bytes": 129805
+    },
+    {
+      "file": "growth-os.png",
+      "status": "CAPTURED",
+      "bytes": 201778
+    },
+    {
+      "file": "company-brain-library.png",
+      "status": "CAPTURED",
+      "bytes": 161089
+    },
+    {
+      "file": "marketing-campaigns.png",
+      "status": "CAPTURED",
+      "bytes": 183179
+    },
+    {
+      "file": "marketing-content.png",
+      "status": "CAPTURED",
+      "bytes": 156146
+    },
+    {
+      "file": "marketing-export.png",
+      "status": "CAPTURED",
+      "bytes": 176855
+    },
+    {
+      "file": "marketing-data.png",
+      "status": "CAPTURED",
+      "bytes": 166000
+    },
+    {
+      "file": "marketing-conversations.png",
+      "status": "CAPTURED",
+      "bytes": 167512
+    },
+    {
+      "file": "marketing-audiences.png",
+      "status": "CAPTURED",
+      "bytes": 198436
+    },
+    {
+      "file": "marketing-products.png",
+      "status": "CAPTURED",
+      "bytes": 193219
+    },
+    {
+      "file": "marketing-growth-hub.png",
+      "status": "CAPTURED",
+      "bytes": 237445
+    },
+    {
+      "file": "marketing-content-engine.png",
+      "status": "CAPTURED",
+      "bytes": 219870
+    },
+    {
+      "file": "marketing-catalog.png",
+      "status": "CAPTURED",
+      "bytes": 232272
+    },
+    {
+      "file": "marketing-plan.png",
+      "status": "CAPTURED",
+      "bytes": 197798
+    },
+    {
+      "file": "marketing-approval.png",
+      "status": "CAPTURED",
+      "bytes": 197489
+    },
+    {
+      "file": "marketing-ledger.png",
+      "status": "CAPTURED",
+      "bytes": 158833
+    },
+    {
+      "file": "marketing-settings.png",
+      "status": "CAPTURED",
+      "bytes": 229928
+    },
+    {
+      "file": "facebook-auto-posting.png",
+      "status": "CAPTURED",
+      "bytes": 176855
+    },
+    {
+      "file": "ad-performance.png",
+      "status": "CAPTURED",
+      "bytes": 193216
+    },
+    {
+      "file": "google-ads-ads.png",
+      "status": "CAPTURED",
+      "bytes": 221546
+    },
+    {
+      "file": "google-ads-ga4.png",
+      "status": "CAPTURED",
+      "bytes": 212371
+    },
+    {
+      "file": "google-ads-merchant.png",
+      "status": "CAPTURED",
+      "bytes": 235012
+    },
+    {
+      "file": "google-ads-gsc.png",
+      "status": "CAPTURED",
+      "bytes": 244587
+    },
+    {
+      "file": "ga4-analytics.png",
+      "status": "CAPTURED",
+      "bytes": 212368
+    },
+    {
+      "file": "google-merchant.png",
+      "status": "CAPTURED",
+      "bytes": 235012
+    },
+    {
+      "file": "google-search-console.png",
+      "status": "CAPTURED",
+      "bytes": 244592
+    },
+    {
+      "file": "marketing-map.png",
+      "status": "CAPTURED",
+      "bytes": 505014
+    },
+    {
+      "file": "email-crm.png",
+      "status": "CAPTURED",
+      "bytes": 137284
+    },
+    {
+      "file": "seo-ceo.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-sources.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-scan.png",
+      "status": "CAPTURED",
+      "bytes": 226909
+    },
+    {
+      "file": "seo-backlog.png",
+      "status": "CAPTURED",
+      "bytes": 226909
+    },
+    {
+      "file": "seo-articles.png",
+      "status": "CAPTURED",
+      "bytes": 226913
+    },
+    {
+      "file": "seo-publish.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-geo.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-category.png",
+      "status": "CAPTURED",
+      "bytes": 226909
+    },
+    {
+      "file": "seo-pipeline.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-reports.png",
+      "status": "CAPTURED",
+      "bytes": 226913
+    },
+    {
+      "file": "seo-advanced.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-advanced-keywords.png",
+      "status": "CAPTURED",
+      "bytes": 226909
+    },
+    {
+      "file": "seo-advanced-articles.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-advanced-websites.png",
+      "status": "CAPTURED",
+      "bytes": 226913
+    },
+    {
+      "file": "seo-advanced-audit.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "seo-advanced-framework.png",
+      "status": "CAPTURED",
+      "bytes": 226909
+    },
+    {
+      "file": "seo-advanced-google-system.png",
+      "status": "CAPTURED",
+      "bytes": 226911
+    },
+    {
+      "file": "youtube-research.png",
+      "status": "CAPTURED",
+      "bytes": 221442
+    },
+    {
+      "file": "youtube-publisher.png",
+      "status": "CAPTURED",
+      "bytes": 224280
+    },
+    {
+      "file": "youtube-connections.png",
+      "status": "CAPTURED",
+      "bytes": 202828
+    },
+    {
+      "file": "tiktok-today.png",
+      "status": "CAPTURED",
+      "bytes": 231487
+    },
+    {
+      "file": "tiktok-market.png",
+      "status": "CAPTURED",
+      "bytes": 229808
+    },
+    {
+      "file": "tiktok-shop.png",
+      "status": "CAPTURED",
+      "bytes": 232861
+    },
+    {
+      "file": "tiktok-publish.png",
+      "status": "CAPTURED",
+      "bytes": 224597
+    },
+    {
+      "file": "tiktok-creators.png",
+      "status": "CAPTURED",
+      "bytes": 222456
+    },
+    {
+      "file": "tiktok-affiliate.png",
+      "status": "CAPTURED",
+      "bytes": 212741
+    },
+    {
+      "file": "tiktok-copilot.png",
+      "status": "CAPTURED",
+      "bytes": 231107
+    },
+    {
+      "file": "tiktok-settings.png",
+      "status": "CAPTURED",
+      "bytes": 238904
+    },
+    {
+      "file": "zalo-oa-publisher.png",
+      "status": "CAPTURED",
+      "bytes": 219510
+    },
+    {
+      "file": "website-builder-setup.png",
+      "status": "CAPTURED",
+      "bytes": 252333
+    },
+    {
+      "file": "website-builder-connect.png",
+      "status": "CAPTURED",
+      "bytes": 226559
+    },
+    {
+      "file": "website-builder-migration.png",
+      "status": "CAPTURED",
+      "bytes": 244573
+    },
+    {
+      "file": "website-builder-system.png",
+      "status": "CAPTURED",
+      "bytes": 236670
+    },
+    {
+      "file": "website-builder-storefront-home.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-storefront-collection.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-storefront-product.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-storefront-checkout.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-storefront-stores.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-storefront-blog.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-landing.png",
+      "status": "CAPTURED",
+      "bytes": 223680
+    },
+    {
+      "file": "website-builder-blog.png",
+      "status": "CAPTURED",
+      "bytes": 212110
+    },
+    {
+      "file": "website-builder-media.png",
+      "status": "CAPTURED",
+      "bytes": 203273
+    },
+    {
+      "file": "website-builder-tracking.png",
+      "status": "CAPTURED",
+      "bytes": 220177
+    },
+    {
+      "file": "website-builder-woocommerce.png",
+      "status": "CAPTURED",
+      "bytes": 249263
+    },
+    {
+      "file": "website-builder-connect-wordpress.png",
+      "status": "CAPTURED",
+      "bytes": 226559
+    },
+    {
+      "file": "website-builder-connect-shopify.png",
+      "status": "CAPTURED",
+      "bytes": 226559
+    },
+    {
+      "file": "website-builder-studio-build.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-studio-learn.png",
+      "status": "CAPTURED",
+      "bytes": 252333
+    },
+    {
+      "file": "website-builder-studio-reference.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "website-builder-studio-trust.png",
+      "status": "CAPTURED",
+      "bytes": 246979
+    },
+    {
+      "file": "ui-factory-preview.png",
+      "status": "CAPTURED",
+      "bytes": 269804
+    },
+    {
+      "file": "ui-factory-lab-inspector.png",
+      "status": "CAPTURED",
+      "bytes": 279834
+    },
+    {
+      "file": "live-ai.png",
+      "status": "CAPTURED",
+      "bytes": 10888
+    },
+    {
+      "file": "media-library.png",
+      "status": "CAPTURED",
+      "bytes": 129949
+    },
+    {
+      "file": "ai-image-designer-designer.png",
+      "status": "CAPTURED",
+      "bytes": 230722
+    },
+    {
+      "file": "ai-image-designer-branding.png",
+      "status": "CAPTURED",
+      "bytes": 166438
+    },
+    {
+      "file": "ai-image-designer-voice.png",
+      "status": "CAPTURED",
+      "bytes": 202007
+    },
+    {
+      "file": "retention-editor-overview.png",
+      "status": "CAPTURED",
+      "bytes": 381550
+    },
+    {
+      "file": "retention-editor-create.png",
+      "status": "CAPTURED",
+      "bytes": 404797
+    },
+    {
+      "file": "retention-editor-editor.png",
+      "status": "CAPTURED",
+      "bytes": 455143
+    },
+    {
+      "file": "retention-editor-jobs.png",
+      "status": "CAPTURED",
+      "bytes": 311745
+    },
+    {
+      "file": "retention-editor-runner.png",
+      "status": "CAPTURED",
+      "bytes": 398130
+    },
+    {
+      "file": "retention-editor-safety.png",
+      "status": "CAPTURED",
+      "bytes": 381550
+    },
+    {
+      "file": "retention-editor-job-render.png",
+      "status": "CAPTURED",
+      "bytes": 311744
+    },
+    {
+      "file": "retention-editor-job-qa.png",
+      "status": "CAPTURED",
+      "bytes": 311741
+    },
+    {
+      "file": "retention-editor-job-visual.png",
+      "status": "CAPTURED",
+      "bytes": 311741
+    },
+    {
+      "file": "retention-editor-job-audit.png",
+      "status": "CAPTURED",
+      "bytes": 311747
+    },
+    {
+      "file": "ecommerce-shopee-home.png",
+      "status": "CAPTURED",
+      "bytes": 242726
+    },
+    {
+      "file": "ecommerce-shopee-api.png",
+      "status": "CAPTURED",
+      "bytes": 209608
+    },
+    {
+      "file": "ecommerce-shopee-market.png",
+      "status": "CAPTURED",
+      "bytes": 191404
+    },
+    {
+      "file": "ecommerce-shopee-opportunities.png",
+      "status": "CAPTURED",
+      "bytes": 218476
+    },
+    {
+      "file": "ecommerce-shopee-campaigns.png",
+      "status": "CAPTURED",
+      "bytes": 223885
+    },
+    {
+      "file": "ecommerce-shopee-creators.png",
+      "status": "CAPTURED",
+      "bytes": 212114
+    },
+    {
+      "file": "ecommerce-shopee-tracking.png",
+      "status": "CAPTURED",
+      "bytes": 188745
+    },
+    {
+      "file": "ecommerce-shopee-orders.png",
+      "status": "CAPTURED",
+      "bytes": 190119
+    },
+    {
+      "file": "ecommerce-shopee-ai.png",
+      "status": "CAPTURED",
+      "bytes": 209656
+    },
+    {
+      "file": "ecommerce-shopee-settings.png",
+      "status": "CAPTURED",
+      "bytes": 229522
+    },
+    {
+      "file": "ecommerce-tiktok-dashboard.png",
+      "status": "CAPTURED",
+      "bytes": 235522
+    },
+    {
+      "file": "ecommerce-tiktok-products.png",
+      "status": "CAPTURED",
+      "bytes": 252194
+    },
+    {
+      "file": "ecommerce-tiktok-orders.png",
+      "status": "CAPTURED",
+      "bytes": 164523
+    },
+    {
+      "file": "ecommerce-tiktok-inventory.png",
+      "status": "CAPTURED",
+      "bytes": 237146
+    },
+    {
+      "file": "ecommerce-tiktok-chat.png",
+      "status": "CAPTURED",
+      "bytes": 294456
+    },
+    {
+      "file": "ecommerce-tiktok-vouchers.png",
+      "status": "CAPTURED",
+      "bytes": 241383
+    },
+    {
+      "file": "ecommerce-tiktok-growth.png",
+      "status": "CAPTURED",
+      "bytes": 201778
+    },
+    {
+      "file": "ecommerce-tiktok-profit.png",
+      "status": "CAPTURED",
+      "bytes": 242317
+    },
+    {
+      "file": "ecommerce-tiktok-market.png",
+      "status": "CAPTURED",
+      "bytes": 232861
+    },
+    {
+      "file": "ecommerce-tiktok-settings.png",
+      "status": "CAPTURED",
+      "bytes": 155281
+    },
+    {
+      "file": "ecommerce-creators-market-radar.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-ai-copilot.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-industry-overview.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-category.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-shops-brands.png",
+      "status": "CAPTURED",
+      "bytes": 393563
+    },
+    {
+      "file": "ecommerce-creators-creators.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-products.png",
+      "status": "CAPTURED",
+      "bytes": 252194
+    },
+    {
+      "file": "ecommerce-creators-video-ads.png",
+      "status": "CAPTURED",
+      "bytes": 234461
+    },
+    {
+      "file": "ecommerce-creators-livestream.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-realtime-engine.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-blueprint.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-search.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-bulk-invite.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-campaigns.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-messages.png",
+      "status": "CAPTURED",
+      "bytes": 224217
+    },
+    {
+      "file": "ecommerce-creators-samples.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-pipeline.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-tracking.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-creators-performance-profit.png",
+      "status": "CAPTURED",
+      "bytes": 202054
+    },
+    {
+      "file": "ecommerce-creators-compliance.png",
+      "status": "CAPTURED",
+      "bytes": 224219
+    },
+    {
+      "file": "ecommerce-online-courses-academy.png",
+      "status": "CAPTURED",
+      "bytes": 141098
+    },
+    {
+      "file": "ecommerce-online-courses-overview.png",
+      "status": "CAPTURED",
+      "bytes": 141074
+    },
+    {
+      "file": "ecommerce-online-courses-learning.png",
+      "status": "CAPTURED",
+      "bytes": 141000
+    },
+    {
+      "file": "ecommerce-online-courses-lessons.png",
+      "status": "CAPTURED",
+      "bytes": 235993
+    },
+    {
+      "file": "ecommerce-online-courses-courses.png",
+      "status": "CAPTURED",
+      "bytes": 150263
+    },
+    {
+      "file": "ecommerce-online-courses-students.png",
+      "status": "CAPTURED",
+      "bytes": 141071
+    },
+    {
+      "file": "ecommerce-online-courses-orders.png",
+      "status": "CAPTURED",
+      "bytes": 164523
+    },
+    {
+      "file": "ecommerce-online-courses-advanced.png",
+      "status": "CAPTURED",
+      "bytes": 141044
+    },
+    {
+      "file": "ecommerce-online-courses-checkout.png",
+      "status": "CAPTURED",
+      "bytes": 141039
+    },
+    {
+      "file": "ecommerce-online-courses-workspace.png",
+      "status": "CAPTURED",
+      "bytes": 141078
+    },
+    {
+      "file": "bot-settings-inbox.png",
+      "status": "CAPTURED",
+      "bytes": 145469
+    },
+    {
+      "file": "bot-settings-flow.png",
+      "status": "CAPTURED",
+      "bytes": 284769
+    },
+    {
+      "file": "bot-settings-bot.png",
+      "status": "CAPTURED",
+      "bytes": 156613
+    },
+    {
+      "file": "bot-settings-ai.png",
+      "status": "CAPTURED",
+      "bytes": 176349
+    },
+    {
+      "file": "bot-settings-rules.png",
+      "status": "CAPTURED",
+      "bytes": 211500
+    },
+    {
+      "file": "bot-settings-metrics.png",
+      "status": "CAPTURED",
+      "bytes": 180782
+    },
+    {
+      "file": "bot-settings-calls.png",
+      "status": "CAPTURED",
+      "bytes": 161732
+    },
+    {
+      "file": "bot-settings-pages.png",
+      "status": "CAPTURED",
+      "bytes": 194520
+    },
+    {
+      "file": "chat-inbox.png",
+      "status": "CAPTURED",
+      "bytes": 145469
+    },
+    {
+      "file": "camera-dashboard.png",
+      "status": "CAPTURED",
+      "bytes": 227564
+    },
+    {
+      "file": "zalo-commerce-setup.png",
+      "status": "CAPTURED",
+      "bytes": 128172
+    },
+    {
+      "file": "zalo-commerce-overview.png",
+      "status": "CAPTURED",
+      "bytes": 134242
+    },
+    {
+      "file": "zalo-commerce-customers.png",
+      "status": "CAPTURED",
+      "bytes": 134313
+    },
+    {
+      "file": "zalo-commerce-oa-consent.png",
+      "status": "CAPTURED",
+      "bytes": 134283
+    },
+    {
+      "file": "zalo-commerce-broadcast.png",
+      "status": "CAPTURED",
+      "bytes": 134386
+    },
+    {
+      "file": "zalo-commerce-publisher.png",
+      "status": "CAPTURED",
+      "bytes": 219543
+    },
+    {
+      "file": "zalo-commerce-vouchers.png",
+      "status": "CAPTURED",
+      "bytes": 134169
+    },
+    {
+      "file": "zalo-commerce-orders.png",
+      "status": "CAPTURED",
+      "bytes": 134498
+    },
+    {
+      "file": "zalo-commerce-affiliate.png",
+      "status": "CAPTURED",
+      "bytes": 134286
+    },
+    {
+      "file": "zalo-commerce-products.png",
+      "status": "CAPTURED",
+      "bytes": 135372
+    },
+    {
+      "file": "zalo-commerce-loyalty.png",
+      "status": "CAPTURED",
+      "bytes": 135218
+    },
+    {
+      "file": "zalo-commerce-outbox.png",
+      "status": "CAPTURED",
+      "bytes": 135848
+    },
+    {
+      "file": "zalo-commerce-reports.png",
+      "status": "CAPTURED",
+      "bytes": 135274
+    },
+    {
+      "file": "zalo-commerce-health.png",
+      "status": "CAPTURED",
+      "bytes": 128220
+    },
+    {
+      "file": "products-warehouse3d.png",
+      "status": "CAPTURED",
+      "bytes": 243720
+    },
+    {
+      "file": "products-catalog.png",
+      "status": "CAPTURED",
+      "bytes": 243720
+    },
+    {
+      "file": "products-promotions.png",
+      "status": "CAPTURED",
+      "bytes": 184190
+    },
+    {
+      "file": "products-combos.png",
+      "status": "CAPTURED",
+      "bytes": 179227
+    },
+    {
+      "file": "products-stocktaking.png",
+      "status": "CAPTURED",
+      "bytes": 182730
+    },
+    {
+      "file": "products-assets.png",
+      "status": "CAPTURED",
+      "bytes": 177045
+    },
+    {
+      "file": "products-purchase.png",
+      "status": "CAPTURED",
+      "bytes": 183472
+    },
+    {
+      "file": "products-export.png",
+      "status": "CAPTURED",
+      "bytes": 184881
+    },
+    {
+      "file": "products-defects.png",
+      "status": "CAPTURED",
+      "bytes": 182310
+    },
+    {
+      "file": "products-carriers.png",
+      "status": "CAPTURED",
+      "bytes": 329853
+    },
+    {
+      "file": "store-transfer.png",
+      "status": "CAPTURED",
+      "bytes": 322506
+    },
+    {
+      "file": "inventory-forecast.png",
+      "status": "CAPTURED",
+      "bytes": 166431
+    },
+    {
+      "file": "retail-store-3d.png",
+      "status": "CAPTURED",
+      "bytes": 413042
+    },
+    {
+      "file": "orders-orders.png",
+      "status": "CAPTURED",
+      "bytes": 155034
+    },
+    {
+      "file": "orders-customers.png",
+      "status": "CAPTURED",
+      "bytes": 128029
+    },
+    {
+      "file": "customers.png",
+      "status": "CAPTURED",
+      "bytes": 128029
+    },
+    {
+      "file": "finance-cfo-ai-tasks.png",
+      "status": "CAPTURED",
+      "bytes": 267807
+    },
+    {
+      "file": "finance-cfo-ai-entry.png",
+      "status": "CAPTURED",
+      "bytes": 267802
+    },
+    {
+      "file": "finance-cfo-ai-reconcile.png",
+      "status": "CAPTURED",
+      "bytes": 267803
+    },
+    {
+      "file": "finance-cfo-ai-modules.png",
+      "status": "CAPTURED",
+      "bytes": 267803
+    },
+    {
+      "file": "finance-cfo-ai-docs.png",
+      "status": "CAPTURED",
+      "bytes": 267802
+    },
+    {
+      "file": "accounting.png",
+      "status": "CAPTURED",
+      "bytes": 196368
+    },
+    {
+      "file": "attendance-payroll.png",
+      "status": "CAPTURED",
+      "bytes": 186571
+    },
+    {
+      "file": "settings-config-home.png",
+      "status": "CAPTURED",
+      "bytes": 123105
+    },
+    {
+      "file": "settings-workspace.png",
+      "status": "CAPTURED",
+      "bytes": 146076
+    },
+    {
+      "file": "settings-members.png",
+      "status": "CAPTURED",
+      "bytes": 138250
+    },
+    {
+      "file": "settings-departments.png",
+      "status": "CAPTURED",
+      "bytes": 133336
+    },
+    {
+      "file": "settings-ai-provider.png",
+      "status": "CAPTURED",
+      "bytes": 37846
+    },
+    {
+      "file": "settings-notifications.png",
+      "status": "CAPTURED",
+      "bytes": 159131
+    },
+    {
+      "file": "settings-security.png",
+      "status": "CAPTURED",
+      "bytes": 130216
+    },
+    {
+      "file": "settings-integrations.png",
+      "status": "CAPTURED",
+      "bytes": 167342
+    },
+    {
+      "file": "settings-stores.png",
+      "status": "CAPTURED",
+      "bytes": 139482
+    },
+    {
+      "file": "settings-shipping-carriers.png",
+      "status": "CAPTURED",
+      "bytes": 230843
+    },
+    {
+      "file": "settings-wifi-attendance.png",
+      "status": "CAPTURED",
+      "bytes": 146160
+    },
+    {
+      "file": "settings-warehouse-settings.png",
+      "status": "CAPTURED",
+      "bytes": 146066
+    },
+    {
+      "file": "settings-permissions.png",
+      "status": "CAPTURED",
+      "bytes": 173413
+    },
+    {
+      "file": "settings-webhooks.png",
+      "status": "CAPTURED",
+      "bytes": 142482
+    },
+    {
+      "file": "data-flow-migration.png",
+      "status": "CAPTURED",
+      "bytes": 251207
+    },
+    {
+      "file": "extensions.png",
+      "status": "CAPTURED",
+      "bytes": 196502
+    },
+    {
+      "file": "training.png",
+      "status": "CAPTURED",
+      "bytes": 115982
+    },
+    {
+      "file": "blank-section.png",
+      "status": "CAPTURED",
+      "bytes": 267803
+    }
+  ]
+}
